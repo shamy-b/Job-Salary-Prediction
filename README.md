@@ -99,10 +99,3 @@ Job-Salary-Prediction/
 - pandas
 - numpy
 
-## License
-
-MIT License
-
-## Author
-
-Shamy B
